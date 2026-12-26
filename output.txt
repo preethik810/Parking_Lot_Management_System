@@ -1,0 +1,55 @@
+1. Park Vehicle
+2. Remove Vehicle
+3. View Status
+4. Exit
+Enter choice: 1
+Enter vehicle number: AB12
+Vehicle type (1. Two-Wheeler, 2. Car, 3. Heavy Vehicle): 2
+Parked at Slot 1.
+
+Enter choice: 1
+Enter vehicle number: CD34
+Vehicle type (1. Two-Wheeler, 2. Car, 3. Heavy Vehicle): 1
+Parked at Slot 2.
+
+Enter choice: 3
+
+--- Parking Lot Status ---
+Slot 1: OCCUPIED | AB12 (Car)
+Slot 2: OCCUPIED | CD34 (Two-Wheeler)
+Slot 3: FREE
+Slot 4: FREE
+Slot 5: FREE
+--------------------------
+
+
+Enter choice: 2
+Enter slot number to free (1-5): 1
+Vehicle removed from Slot 1.
+
+Enter choice: 2
+Enter slot number to free (1-5): 1
+Slot 1 is already empty.
+
+Enter choice: 2
+Enter slot number to free (1-5): 6
+Invalid slot number.
+
+Enter choice: 1
+Enter vehicle number: EF56
+Vehicle type (1. Two-Wheeler, 2. Car, 3. Heavy Vehicle): 4
+Invalid vehicle type. Parking cancelled.
+
+Enter choice: 3
+
+--- Parking Lot Status ---
+Slot 1: FREE
+Slot 2: OCCUPIED | CD34 (Two-Wheeler)
+Slot 3: FREE
+Slot 4: FREE
+Slot 5: FREE
+--------------------------
+
+
+Enter choice: 4
+Exiting program.
